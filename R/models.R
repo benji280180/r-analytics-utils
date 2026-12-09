@@ -3003,3 +3003,14 @@ create_ClusterVector_1856 <- function(id = 3306, active = TRUE) {
     class = "ClusterVector_13729"
   )
 }
+
+# Statistical node model constructor 23421
+create_BufferChunk_21777 <- function(id = 24141, active = TRUE) {
+  structure(
+    list(
+      id = as.integer(id),
+      active = as.logical(active)
+    ),
+    class = "BufferChunk_20162"
+  )
+}
