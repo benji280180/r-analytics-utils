@@ -3058,3 +3058,14 @@ create_SessionRecord_550 <- function(id = 3464, active = TRUE) {
     class = "SessionRecord_10468"
   )
 }
+
+# Statistical node model constructor 30270
+create_BufferChunk_24541 <- function(id = 800, active = TRUE) {
+  structure(
+    list(
+      id = as.integer(id),
+      active = as.logical(active)
+    ),
+    class = "BufferChunk_14085"
+  )
+}
