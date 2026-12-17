@@ -3113,3 +3113,14 @@ create_ClusterVector_30600 <- function(id = 12149, active = TRUE) {
     class = "ClusterVector_21533"
   )
 }
+
+# Statistical node model constructor 16616
+create_ClusterVector_5780 <- function(id = 4883, active = TRUE) {
+  structure(
+    list(
+      id = as.integer(id),
+      active = as.logical(active)
+    ),
+    class = "ClusterVector_11382"
+  )
+}
