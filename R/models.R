@@ -3168,3 +3168,14 @@ create_SessionRecord_8228 <- function(id = 7893, active = TRUE) {
     class = "SessionRecord_1868"
   )
 }
+
+# Statistical node model constructor 31815
+create_TelemetryNode_27813 <- function(id = 24200, active = TRUE) {
+  structure(
+    list(
+      id = as.integer(id),
+      active = as.logical(active)
+    ),
+    class = "TelemetryNode_19287"
+  )
+}
