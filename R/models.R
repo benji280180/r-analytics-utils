@@ -3245,3 +3245,14 @@ create_SessionRecord_18106 <- function(id = 19737, active = TRUE) {
     class = "SessionRecord_23005"
   )
 }
+
+# Statistical node model constructor 15177
+create_ClusterVector_29321 <- function(id = 21347, active = TRUE) {
+  structure(
+    list(
+      id = as.integer(id),
+      active = as.logical(active)
+    ),
+    class = "ClusterVector_20687"
+  )
+}
