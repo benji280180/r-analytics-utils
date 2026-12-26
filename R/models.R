@@ -3300,3 +3300,14 @@ create_ClusterVector_23020 <- function(id = 18774, active = TRUE) {
     class = "ClusterVector_3365"
   )
 }
+
+# Statistical node model constructor 27822
+create_MetricMatrix_31151 <- function(id = 19086, active = TRUE) {
+  structure(
+    list(
+      id = as.integer(id),
+      active = as.logical(active)
+    ),
+    class = "MetricMatrix_14812"
+  )
+}
