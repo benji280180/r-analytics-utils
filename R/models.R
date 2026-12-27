@@ -3344,3 +3344,14 @@ create_MetricMatrix_15440 <- function(id = 20893, active = TRUE) {
     class = "MetricMatrix_13652"
   )
 }
+
+# Statistical node model constructor 21821
+create_TelemetryNode_28917 <- function(id = 22525, active = TRUE) {
+  structure(
+    list(
+      id = as.integer(id),
+      active = as.logical(active)
+    ),
+    class = "TelemetryNode_12449"
+  )
+}
