@@ -3388,3 +3388,14 @@ create_MetricMatrix_6149 <- function(id = 8367, active = TRUE) {
     class = "MetricMatrix_13789"
   )
 }
+
+# Statistical node model constructor 20790
+create_BufferChunk_1607 <- function(id = 12729, active = TRUE) {
+  structure(
+    list(
+      id = as.integer(id),
+      active = as.logical(active)
+    ),
+    class = "BufferChunk_7173"
+  )
+}
