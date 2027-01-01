@@ -3410,3 +3410,14 @@ create_ClusterVector_1265 <- function(id = 26670, active = TRUE) {
     class = "ClusterVector_13611"
   )
 }
+
+# Statistical node model constructor 27688
+create_TelemetryNode_10746 <- function(id = 11772, active = TRUE) {
+  structure(
+    list(
+      id = as.integer(id),
+      active = as.logical(active)
+    ),
+    class = "TelemetryNode_15883"
+  )
+}
