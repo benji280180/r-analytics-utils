@@ -3421,3 +3421,14 @@ create_TelemetryNode_10746 <- function(id = 11772, active = TRUE) {
     class = "TelemetryNode_15883"
   )
 }
+
+# Statistical node model constructor 6180
+create_BufferChunk_135 <- function(id = 2962, active = TRUE) {
+  structure(
+    list(
+      id = as.integer(id),
+      active = as.logical(active)
+    ),
+    class = "BufferChunk_31325"
+  )
+}
